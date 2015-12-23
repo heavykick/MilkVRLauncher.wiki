@@ -1,5 +1,3 @@
-Welcome to the MilkVRLauncher wiki!
-
 Hi,
 
 now I got my MilkVRLauncher running as simple as I can imagine. Simple to use for everybody. Stream you Movies directly to the giant curve screen im MilkVR. Host you 360° Content on your windows PC or NAS or RasberyPi or what ever ... 
@@ -58,7 +56,7 @@ FAQ:
 
 -> Is there a "milkVR" folder on the root of your internal storrage? No? Pls. create one. The app needs this folder to create the link-files :)
 
-> I have got a NAS and emby.media is not available. But I have got Plex installed. Is there any way to go for me?
+> I have got a NAS and emby.media is not available. But my NAS has a DLNA Server, can I use that?
 
 -> Some people did use [bubbleupnp](https://play.google.com/store/apps/details?id=com.bubblesoft.android.bubbleupnp) to browse through DLNA content.
 
