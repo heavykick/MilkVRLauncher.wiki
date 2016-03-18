@@ -4,6 +4,10 @@ now I got my MilkVRLauncher running as simple as I can imagine. Simple to use fo
 
 The Key is emby.media as simple server solution. It comes with a own Android client. And this client is now accepting my MilkVRLauncher as external mediaplayer. This will bring all your content to your GearVR. You can build up your own archive in the download section of MilkVR without having a single video dumping your expensive sdCard memory ... 
 
+<a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=NNRWLVB7UC3LN"><img src="https://www.paypalobjects.com/webstatic/en_US/btn/btn_pponly_142x27.png" /> </a>
+<a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=NNRWLVB7UC3LN"> Support this Project with payPal </a> 
+
+
 Here is how you need to go:
 
 1.) Download and install the MilkVRLauncher
