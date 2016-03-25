@@ -2,6 +2,10 @@ Hi,
 
 now I got my MilkVRLauncher running as simple as I can imagine. Simple to use for everybody. Stream you Movies directly to the giant curve screen im MilkVR. Host you 360° Content on your windows PC or NAS or RasberyPi or what ever ... 
 
+MilkVRLauncher will work with every DLNA server or other http streaming solutions. You can use anDLNA or BubbleUpnP.
+
+Here a eli5 if you don't have a existing DLNA server:
+
 The Key is emby.media as simple server solution. It comes with a own Android client. And this client is now accepting my MilkVRLauncher as external mediaplayer. This will bring all your content to your GearVR. You can build up your own archive in the download section of MilkVR without having a single video dumping your expensive sdCard memory ... 
 
 <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=NNRWLVB7UC3LN"><img src="https://www.paypalobjects.com/webstatic/en_US/btn/btn_pponly_142x27.png" /> </a>
@@ -55,6 +59,8 @@ The screen stays black :(
 MilkVRLauncher crashes when I try to create a link
 
 -> Is there a "milkVR" folder on the root of your internal storrage? No? Pls. create one. The app needs this folder to create the link-files :)
+
+-> MilkVR has to be installed. If you can't find it in oculus store use VPN like Hola to download MilkVR.
 
 I have got a NAS and emby.media is not available. But my NAS has a DLNA Server, can I use that?
 
